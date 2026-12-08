@@ -1,10 +1,10 @@
 # policy-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Fail-closed Rego policy evaluation for Rust: bundle loading, dialect auto-detect, typed verdicts. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [policy-kit](https://docs.rs/policy-kit): v?, 
+- [policy-kit](https://docs.rs/policy-kit): v0.1.1, Fail-closed Rego policy evaluation for Rust: bundle loading, dialect auto-detect, typed verdicts
 
 ## Docs
 
